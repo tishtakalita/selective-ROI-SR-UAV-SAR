@@ -1,0 +1,28 @@
+# Datasets & Archives 
+*.zip
+*.tar
+*.tar.gz
+data/
+heridal_degraded/
+heridal_patches/
+HERIDAL-1/
+
+# Model Weights & Training Outputs
+*.pt
+*.pth
+*.onnx
+*.safetensors
+runs/
+weights/
+checkpoints/
+wandb/
+
+# Python & Jupyter Cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# OS Junk Files
+.DS_Store
+Thumbs.db
